@@ -1,0 +1,6 @@
+{
+  "name": "SAM NEXUS",
+  "description": "Next-generation voice-first multimodal AI assistant, Creator Studio, Agent Orchestrator, and AI App Builder by ROBOCORE EINSTEIN.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
